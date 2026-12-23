@@ -1,0 +1,20 @@
+
+/* Navigation and reading rhythm */
+html{-webkit-text-size-adjust:100%}
+h1,h2{text-wrap:balance}
+p,li{text-wrap:pretty}
+a.enquire{color:inherit;text-decoration:underline;text-underline-offset:.22em}
+button,a,input,summary{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media (max-width:720px){input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,1em)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}::view-transition-old(root),::view-transition-new(root){animation:none!important}}
+
+.hero h1{font-size:clamp(48px,min(8.2vw,11.5vh),126px);line-height:.98;padding-top:20px}
+.travel{display:flex;align-items:center;justify-content:center;gap:13px;margin:12px auto 0;font-size:18px;font-weight:600;padding:0 16px;text-align:center}
+.travel i{background:currentColor;width:26px;height:1px}
+.hero .next{align-self:center;display:flex;gap:14px;align-items:center;text-decoration:none;min-height:46px;font-weight:600;font-size:17px;color:var(--k)}
+.hero .next:hover{text-decoration:underline;text-underline-offset:4px}
+.hero .ctl input{min-width:0}
+@media(max-width:720px){.travel{font-size:16px;gap:6px;flex-direction:column;margin-top:9px}.travel i{display:none}.hero h1{font-size:min(14vw,66px)}.hero .tab{height:36svh;min-height:220px}.ctl #so{min-height:44px}}
+.hero .next{background:transparent;padding:0 10px;font-family:inherit;line-height:1.2;font-weight:600}.hero .next:hover{background:none;color:var(--k)}.tab .fb{font-size:clamp(24px,4.3vw,36px);padding:12px 22px;border-radius:8px;margin:12px auto;line-height:1.1}.tab:not(:has(canvas)){height:auto;min-height:0}.nap .gl:not(:has(canvas)),.de .gl:not(:has(canvas)){display:none}.nap:not(:has(canvas)),.de:not(:has(canvas)){display:block}.travel i{flex-shrink:0}@media(max-width:640px){.hero .travel{display:block;max-width:22em}.travel i{display:inline}.travel i:after{content:" · "}.hero .ctl label{padding-block:6px}.hero .tab{min-height:205px;height:33svh}}
+@media(max-width:720px){.hero .travel i{background:transparent;width:auto}.hero .travel{padding:0 6px;max-width:100%;font-size:15px;line-height:1.3}}

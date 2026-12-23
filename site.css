@@ -49,3 +49,7 @@ footer{background:var(--k);color:#fff;padding:70px 0 44px;border-top:12px solid 
 @media(max-width:360px){.ctl>.st{padding:12px 4px;grid-template-columns:32px 1fr 32px}.st button{width:32px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}@view-transition{navigation:none}.js [data-r]{opacity:1;transform:none}.sunb{left:50%;top:20px}.doc mark{background-size:100% 100%}}
 @media print{header,footer,.len,.note,.pt{display:none}.js .pp:not(.on){display:grid}}
+/* Media refinements */
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){a:has(>img),button:has(>img){transition:box-shadow .32s ease}a:has(>img):hover,button:has(>img):hover{box-shadow:0 9px 25px #15162215}}
+ .lg2 img{border-radius:50%;width:min(72%,350px);height:auto;box-shadow:0 14px 46px #24190521}.fb{border-radius:22px}
